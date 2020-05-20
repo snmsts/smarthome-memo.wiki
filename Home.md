@@ -35,7 +35,7 @@
 ## +style
  wifi?
  https://plusstyle.jp/shopping/?category=home_interior
- 商品開発はしてなさそう。どこのoemだか調べた気がしたんだけど謎。
+ 商品開発はしてなさそう。
  e17のwifi電球とかブラインドエンジンは他社には無いかな。（電動ブラインドそのものはikeaにもあるがこれは既存のブラインドにとりつけ)
 
 ## kioxia
